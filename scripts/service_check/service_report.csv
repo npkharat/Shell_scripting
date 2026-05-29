@@ -1,0 +1,97 @@
+SERVICE,STATUS
+apparmor,RUNNING
+avahi-daemon,RUNNING
+colord,RUNNING
+cron,RUNNING
+cups,RUNNING
+dbus,RUNNING
+ModemManager,RUNNING
+NetworkManager,RUNNING
+openvpn,RUNNING
+polkit,RUNNING
+rsyslog,RUNNING
+snapd,RUNNING
+sshd,RUNNING
+ssh,RUNNING
+systemd-journald,RUNNING
+systemd-logind,RUNNING
+systemd-resolved,RUNNING
+systemd-timesyncd,RUNNING
+systemd-timesyncd.service,RUNNING
+systemd-udevd,RUNNING
+ufw,RUNNING
+wpa_supplicant,RUNNING
+acpid,NOT RUNNING
+alertmanager,NOT RUNNING
+apache2,NOT RUNNING
+apache2.service,NOT RUNNING
+apache-tomcat,NOT RUNNING
+atd,NOT RUNNING
+auditd,NOT RUNNING
+bind9,NOT RUNNING
+bluetooth,NOT RUNNING
+chrony,NOT RUNNING
+containerd,NOT RUNNING
+dnsmasq,NOT RUNNING
+docker,NOT RUNNING
+docker.socket,NOT RUNNING
+elasticsearch,NOT RUNNING
+elasticsearch.service,NOT RUNNING
+etcd,NOT RUNNING
+fail2ban,NOT RUNNING
+firewalld,NOT RUNNING
+gitlab,NOT RUNNING
+gitlab-runner,NOT RUNNING
+grafana-server,NOT RUNNING
+hadoop,NOT RUNNING
+haproxy,NOT RUNNING
+hdfs,NOT RUNNING
+jenkins,NOT RUNNING
+jetty,NOT RUNNING
+kafka,NOT RUNNING
+kibana,NOT RUNNING
+kube-apiserver,NOT RUNNING
+kubelet,NOT RUNNING
+kube-proxy,NOT RUNNING
+logstash,NOT RUNNING
+lvm2-monitor,NOT RUNNING
+lxd,NOT RUNNING
+mariadb,NOT RUNNING
+memcached,NOT RUNNING
+mongodb,NOT RUNNING
+mongod,NOT RUNNING
+mysqld,NOT RUNNING
+mysql,NOT RUNNING
+networking,NOT RUNNING
+nfs-client,NOT RUNNING
+nfs-server,NOT RUNNING
+nginx-debug,NOT RUNNING
+nginx-ingress,NOT RUNNING
+nginx,NOT RUNNING
+nginx.service,NOT RUNNING
+nginx-unit,NOT RUNNING
+nmbd,NOT RUNNING
+node-exporter,NOT RUNNING
+ntp,NOT RUNNING
+php-fpm,NOT RUNNING
+postgres,NOT RUNNING
+postgresql,NOT RUNNING
+proftpd,NOT RUNNING
+prometheus,NOT RUNNING
+rabbitmq-server,NOT RUNNING
+redis,NOT RUNNING
+redis-server,NOT RUNNING
+rpcbind,NOT RUNNING
+rsync,NOT RUNNING
+smbd,NOT RUNNING
+spark,NOT RUNNING
+squid,NOT RUNNING
+strongswan,NOT RUNNING
+systemd-networkd,NOT RUNNING
+tomcat,NOT RUNNING
+tor,NOT RUNNING
+varnish,NOT RUNNING
+vsftpd,NOT RUNNING
+wildfly,NOT RUNNING
+yarn,NOT RUNNING
+zookeeper,NOT RUNNING
